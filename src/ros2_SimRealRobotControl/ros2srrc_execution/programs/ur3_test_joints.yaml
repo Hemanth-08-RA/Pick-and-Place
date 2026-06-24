@@ -1,0 +1,19 @@
+Specifications:
+  Robot: "ur3"
+  EndEffector: "ParallelGripper"
+  EELink: "EE_robotiq_hande"
+  Objects: ["box"]
+
+Sequence:
+  - Step: 1
+    Name: "MoveJ - Test Joints"
+    Type: "MoveJ"
+    Speed: 0.5
+    Delay: 2.0
+    Input:
+      joint1: 90.0
+      joint2: -60.0
+      joint3: 90.0
+      joint4: -120.0
+      joint5: -90.0
+      joint6: 0.0

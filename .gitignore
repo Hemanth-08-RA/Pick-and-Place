@@ -1,0 +1,12 @@
+# ROS 2 build directories
+build/
+install/
+log/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS specific files
+.DS_Store
+Thumbs.db
