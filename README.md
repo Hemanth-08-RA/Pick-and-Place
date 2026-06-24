@@ -2,6 +2,8 @@
 
 This repository contains the ROS 2 Humble workspace for a pick-and-place simulation featuring a Universal Robots **UR3 arm** equipped with a **Robotiq Hand-E parallel gripper** on top of a static robot stand. The simulation uses **MoveIt 2** for motion planning and the **IFRA Link Attacher** plugin to grasp and transfer a small cube (box) on a table.
 
+![Simulation Setup](media/simulation_screenshot.png)
+
 ---
 
 ## 🛠️ Prerequisites & Installation
